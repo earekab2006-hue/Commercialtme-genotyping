@@ -1,0 +1,149 @@
+{
+  "version": "1.0.0",
+  "citation": "Baker E, Mehaffy N. Inference of cancer driver mutations from tumor microenvironment composition: a pan-cancer study with cross-platform external validation. Scientific Reports (submitted).",
+  "cancer_types": {
+    "GBM": {
+      "name": "Glioblastoma",
+      "n_signatures": 22,
+      "drivers": {
+        "EGFR_amp": {"type": "cna", "gene": "EGFR", "threshold": 2, "exclude_ambiguous": true, "description": "EGFR amplification (GISTIC >= 2 vs <= 0)"},
+        "TP53":     {"type": "mutation", "gene": "TP53", "description": "TP53 functional mutation"}
+      },
+      "signatures": {
+        "Oligodendrocyte":   ["MBP","MOG","PLP1","MAG","CNP","CLDN11","MOBP","ERMN"],
+        "OPC":               ["PDGFRA","CSPG4","OLIG2","SOX10"],
+        "Astrocyte":         ["GFAP","VIM","S100B","ALDH1L1","AQP4","SOX9"],
+        "NPC_like":          ["SOX2","NES","PAX6","HES1","MSI1"],
+        "Cycling_NPC":       ["SOX2","NES","MKI67","TOP2A","PCNA"],
+        "Macrophage_M1":     ["CD68","CD80","CD86","IL1B","TNF","NOS2","CXCL10"],
+        "Macrophage_M2":     ["CD68","CD163","MRC1","MSR1","TGFB1","IL10"],
+        "Microglia":         ["CX3CR1","P2RY12","TMEM119","SALL1","CSF1R"],
+        "Monocyte":          ["CD14","FCGR3A","S100A8","S100A9","VCAN","FCN1"],
+        "Dendritic_cDC":     ["CD1C","CLEC10A","FCER1A","CLEC9A","XCR1"],
+        "T_CD8_Cytotoxic":   ["CD8A","CD8B","GZMA","GZMB","PRF1","IFNG","NKG7"],
+        "T_CD8_Exhausted":   ["CD8A","PDCD1","LAG3","HAVCR2","TIGIT","TOX","CTLA4"],
+        "T_CD4_Helper":      ["CD4","IL7R","TCF7","CCR7","SELL","LEF1"],
+        "T_Regulatory":      ["FOXP3","IL2RA","CTLA4","TNFRSF18","IKZF2"],
+        "NK_Cell":           ["NCAM1","NKG7","KLRD1","KLRB1","GNLY","NCR1"],
+        "B_Cell":            ["CD19","MS4A1","CD79A","CD79B","PAX5","BANK1"],
+        "Mast":              ["KIT","TPSAB1","TPSB2","CPA3","HPGDS","HDC"],
+        "Neutrophil":        ["FCGR3B","CSF3R","CXCR1","CXCR2","S100A8","S100A12"],
+        "Endothelial":       ["PECAM1","VWF","CDH5","CLDN5","FLT1","KDR","ERG"],
+        "Pericyte":          ["RGS5","PDGFRB","NOTCH3","MCAM","DES"],
+        "Fibroblast":        ["COL1A1","COL1A2","COL3A1","DCN","LUM","FAP","PDGFRA"],
+        "Neuron":            ["RBFOX3","SYN1","SLC17A7","GAD1","GAD2","SNAP25"]
+      }
+    },
+    "BRCA": {
+      "name": "Breast Cancer",
+      "n_signatures": 22,
+      "drivers": {
+        "ERBB2_amp": {"type": "cna", "gene": "ERBB2", "threshold": 2, "description": "ERBB2/HER2 amplification"},
+        "TP53":      {"type": "mutation", "gene": "TP53", "description": "TP53 functional mutation"},
+        "CDH1":      {"type": "mutation", "gene": "CDH1", "description": "CDH1 functional mutation"},
+        "GATA3":     {"type": "mutation", "gene": "GATA3", "description": "GATA3 functional mutation"},
+        "MAP3K1":    {"type": "mutation", "gene": "MAP3K1", "description": "MAP3K1 functional mutation"},
+        "PIK3CA":    {"type": "mutation", "gene": "PIK3CA", "description": "PIK3CA functional mutation"}
+      },
+      "signatures": {
+        "Luminal_Mature":    ["ESR1","PGR","FOXA1","GATA3","TFF1","TFF3","AGR2","KRT18"],
+        "Luminal_Progenitor":["KIT","ALDH1A3","ELF5","KRT14","KRT5","PROM1"],
+        "Basal_Epithelial":  ["KRT5","KRT14","KRT17","TP63","EGFR","LAMB3","LAMC2"],
+        "HER2_Program":      ["ERBB2","GRB7","PGAP3","STARD3","TCAP","ORMDL3"],
+        "Cycling_Epithelial":["MKI67","TOP2A","PCNA","CDK1","CCNB1","BIRC5","AURKA"],
+        "Macrophage_M1":     ["CD68","CD80","CD86","IL1B","TNF","NOS2","CXCL10"],
+        "Macrophage_M2":     ["CD68","CD163","MRC1","MSR1","TGFB1","IL10"],
+        "Monocyte":          ["CD14","FCGR3A","S100A8","S100A9","VCAN","FCN1"],
+        "Dendritic_cDC1":    ["CLEC9A","XCR1","BATF3","IRF8","IDO1"],
+        "Mast":              ["KIT","TPSAB1","TPSB2","CPA3","HPGDS","HDC"],
+        "T_CD8_Cytotoxic":   ["CD8A","CD8B","GZMA","GZMB","PRF1","IFNG","NKG7"],
+        "T_CD8_Exhausted":   ["CD8A","PDCD1","LAG3","HAVCR2","TIGIT","TOX","CTLA4"],
+        "T_CD4_Helper":      ["CD4","IL7R","TCF7","CCR7","SELL","LEF1"],
+        "T_Regulatory":      ["FOXP3","IL2RA","CTLA4","TNFRSF18","IKZF2"],
+        "NK_Cell":           ["NCAM1","NKG7","KLRD1","KLRB1","GNLY","NCR1"],
+        "B_Cell":            ["CD19","MS4A1","CD79A","CD79B","PAX5","BANK1"],
+        "Plasma_Cell":       ["JCHAIN","MZB1","SDC1","IGHG1","IGKC","XBP1"],
+        "Fibroblast":        ["COL1A1","COL1A2","COL3A1","DCN","LUM","FAP","PDGFRA"],
+        "CAF_Activated":     ["ACTA2","FAP","PDPN","POSTN","FN1","CTHRC1"],
+        "Endothelial":       ["PECAM1","VWF","CDH5","CLDN5","FLT1","KDR","ERG"],
+        "Pericyte":          ["RGS5","PDGFRB","NOTCH3","MCAM","ACTA2","DES"],
+        "Adipocyte":         ["ADIPOQ","LEP","FABP4","PPARG","LPL","CFD"]
+      }
+    },
+    "LUAD": {
+      "name": "Lung Adenocarcinoma",
+      "n_signatures": 25,
+      "drivers": {
+        "KRAS":  {"type": "mutation", "gene": "KRAS", "description": "KRAS functional mutation"},
+        "EGFR":  {"type": "mutation", "gene": "EGFR", "description": "EGFR functional mutation"},
+        "TP53":  {"type": "mutation", "gene": "TP53", "description": "TP53 functional mutation"},
+        "STK11": {"type": "mutation", "gene": "STK11", "description": "STK11/LKB1 functional mutation"}
+      },
+      "signatures": {
+        "AT2_Alveolar":      ["SFTPC","SFTPA1","SFTPA2","SFTPB","ABCA3","SLC34A2","NAPSA","ETV5"],
+        "AT1_Alveolar":      ["AGER","PDPN","CAV1","AQP5","HOPX","CLIC5"],
+        "Club_Cell":         ["SCGB1A1","SCGB3A1","SCGB3A2","MUC5B","CYP2F1"],
+        "Ciliated":          ["FOXJ1","TPPP3","PIFO","CCDC78","DNAH5","CFAP43"],
+        "Basal":             ["KRT5","KRT17","TP63","KRT14","NGFR","ITGA6"],
+        "Cycling_Epithelial":["MKI67","TOP2A","PCNA","CDK1","CCNB1","BIRC5","AURKA"],
+        "Macrophage_M1":     ["CD68","CD80","CD86","IL1B","TNF","NOS2","CXCL10"],
+        "Macrophage_M2":     ["CD68","CD163","MRC1","MSR1","TGFB1","IL10"],
+        "Macrophage_Alveolar":["MARCO","FABP4","MCEMP1","RBP4","PPARG"],
+        "Monocyte":          ["CD14","FCGR3A","S100A8","S100A9","VCAN","FCN1"],
+        "Dendritic_cDC1":    ["CLEC9A","XCR1","BATF3","IRF8","IDO1"],
+        "Dendritic_pDC":     ["LILRA4","IRF7","IL3RA","CLEC4C","TCF4"],
+        "Mast":              ["KIT","TPSAB1","TPSB2","CPA3","HPGDS","HDC"],
+        "Neutrophil":        ["FCGR3B","CSF3R","CXCR1","CXCR2","S100A8","S100A12"],
+        "T_CD8_Cytotoxic":   ["CD8A","CD8B","GZMA","GZMB","PRF1","IFNG","NKG7"],
+        "T_CD8_Exhausted":   ["CD8A","PDCD1","LAG3","HAVCR2","TIGIT","TOX","CTLA4"],
+        "T_CD4_Helper":      ["CD4","IL7R","TCF7","CCR7","SELL","LEF1"],
+        "T_Regulatory":      ["FOXP3","IL2RA","CTLA4","TNFRSF18","IKZF2"],
+        "NK_Cell":           ["NCAM1","NKG7","KLRD1","KLRB1","GNLY","NCR1"],
+        "B_Cell":            ["CD19","MS4A1","CD79A","CD79B","PAX5","BANK1"],
+        "Plasma_Cell":       ["JCHAIN","MZB1","SDC1","IGHG1","IGKC","XBP1"],
+        "Fibroblast":        ["COL1A1","COL1A2","COL3A1","DCN","LUM","FAP","PDGFRA"],
+        "CAF_Activated":     ["ACTA2","FAP","PDPN","POSTN","FN1","CTHRC1"],
+        "Endothelial":       ["PECAM1","VWF","CDH5","CLDN5","FLT1","KDR","ERG"],
+        "Pericyte":          ["RGS5","PDGFRB","NOTCH3","MCAM","ACTA2","DES"]
+      }
+    },
+    "CRC": {
+      "name": "Colorectal Cancer",
+      "n_signatures": 27,
+      "drivers": {
+        "KRAS": {"type": "mutation", "gene": "KRAS", "description": "KRAS functional mutation"},
+        "BRAF": {"type": "mutation", "gene": "BRAF", "description": "BRAF V600E mutation"},
+        "TP53": {"type": "mutation", "gene": "TP53", "description": "TP53 functional mutation"}
+      },
+      "signatures": {
+        "Colonocyte_Mature": ["CA2","AQP8","SLC26A3","GUCA2A","GUCA2B","MS4A12","CEACAM7"],
+        "Goblet":            ["MUC2","TFF3","SPDEF","FCGBP","ZG16","CLCA1","AGR2"],
+        "Stem_Cell":         ["LGR5","ASCL2","OLFM4","SOX9","EPHB2","RNF43"],
+        "Paneth_Like":       ["DEFA5","DEFA6","LYZ","REG3A","REG4"],
+        "Cycling_Epithelial":["MKI67","TOP2A","PCNA","CDK1","CCNB1","BIRC5","AURKA"],
+        "EMT_Program":       ["VIM","SNAI1","SNAI2","ZEB1","ZEB2","TWIST1","CDH2"],
+        "CMS2_Canonical":    ["WNT2","WNT5A","FZD1","LRP5","AXIN2","MYC","CCND1"],
+        "Macrophage_M1":     ["CD68","CD80","CD86","IL1B","TNF","NOS2","CXCL10"],
+        "Macrophage_M2":     ["CD68","CD163","MRC1","MSR1","TGFB1","IL10"],
+        "Monocyte":          ["CD14","FCGR3A","S100A8","S100A9","VCAN","FCN1"],
+        "Dendritic_cDC":     ["CD1C","CLEC10A","FCER1A","CD1E","CLEC9A","XCR1"],
+        "Dendritic_pDC":     ["LILRA4","IRF7","IL3RA","CLEC4C","TCF4"],
+        "Mast":              ["KIT","TPSAB1","TPSB2","CPA3","HPGDS","HDC"],
+        "Neutrophil":        ["FCGR3B","CSF3R","CXCR1","CXCR2","S100A8","S100A12"],
+        "T_CD8_Cytotoxic":   ["CD8A","CD8B","GZMA","GZMB","PRF1","IFNG","NKG7"],
+        "T_CD8_Exhausted":   ["CD8A","PDCD1","LAG3","HAVCR2","TIGIT","TOX","CTLA4"],
+        "T_CD4_Helper":      ["CD4","IL7R","TCF7","CCR7","SELL","LEF1"],
+        "T_Regulatory":      ["FOXP3","IL2RA","CTLA4","TNFRSF18","IKZF2"],
+        "NK_Cell":           ["NCAM1","NKG7","KLRD1","KLRB1","GNLY","NCR1"],
+        "B_Cell":            ["CD19","MS4A1","CD79A","CD79B","PAX5","BANK1"],
+        "Plasma_Cell":       ["JCHAIN","MZB1","SDC1","IGHG1","IGKC","XBP1"],
+        "Fibroblast":        ["COL1A1","COL1A2","COL3A1","DCN","LUM","FAP","PDGFRA"],
+        "CAF_Activated":     ["ACTA2","FAP","PDPN","POSTN","FN1","CTHRC1"],
+        "Endothelial":       ["PECAM1","VWF","CDH5","CLDN5","FLT1","KDR","ERG"],
+        "Pericyte":          ["RGS5","PDGFRB","NOTCH3","MCAM","ACTA2","DES"],
+        "MMR_Deficiency":    ["MLH1","MSH2","MSH6","PMS2","EPCAM"],
+        "IFN_Gamma":         ["IFNG","CXCL9","CXCL10","CXCL11","IDO1","STAT1","IRF1"]
+      }
+    }
+  }
+}

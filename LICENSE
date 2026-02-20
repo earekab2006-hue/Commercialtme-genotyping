@@ -1,0 +1,60 @@
+Creative Commons Attribution-NonCommercial 4.0 International License
+
+Copyright (c) 2026 Elizabeth Baker
+
+This work is licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License.
+
+To view a copy of this license, visit:
+https://creativecommons.org/licenses/by-nc/4.0/
+
+You are free to:
+
+  Share — copy and redistribute the material in any medium or format
+  Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+
+  Attribution — You must give appropriate credit, provide a link to the
+  license, and indicate if changes were made. You must cite:
+
+    Baker E, Mehaffy N. Inference of cancer driver mutations from tumor
+    microenvironment composition: a pan-cancer study with cross-platform
+    external validation. Scientific Reports (submitted), 2026.
+
+  NonCommercial — You may not use the material for commercial purposes.
+
+  No additional restrictions — You may not apply legal terms or
+  technological measures that legally restrict others from doing anything
+  the license permits.
+
+===============================================================================
+ADDITIONAL TERMS
+===============================================================================
+
+COMMERCIAL LICENSING
+
+Commercial use of any component of this repository — including source code,
+trained model weights (.joblib), and TME signature definitions
+(signatures.json) — requires a separate commercial license agreement.
+
+Commercial use includes but is not limited to:
+  - Incorporation into diagnostic products or clinical decision support tools
+  - Use within commercial bioinformatics platforms or pipelines
+  - Offering predictions derived from these models as a service
+  - Integration into pharmaceutical research and development workflows
+  - Redistribution as part of a commercial software package
+
+For commercial licensing inquiries, contact: earekab2006@gmail.com
+
+PATENT NOTICE
+
+Methods described herein are the subject of pending patent applications.
+Use of these methods may require a patent license independent of this
+software license.
+
+DISCLAIMER
+
+THIS SOFTWARE AND ASSOCIATED MODEL ARTIFACTS ARE PROVIDED "AS IS" WITHOUT
+WARRANTY OF ANY KIND. THIS SOFTWARE IS INTENDED FOR RESEARCH USE ONLY AND
+HAS NOT BEEN VALIDATED FOR CLINICAL DIAGNOSTIC USE.

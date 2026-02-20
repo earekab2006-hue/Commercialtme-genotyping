@@ -1,0 +1,8 @@
+*.ipynb
+*_patched.ipynb
+patch_notebook.py
+export_models.py
+tests/
+.git/
+__pycache__/
+*.pyc
